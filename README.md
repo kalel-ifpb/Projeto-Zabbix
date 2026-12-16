@@ -29,7 +29,6 @@ O ambiente é composto por duas máquinas virtuais: o servidor de monitoramento 
 ```text
 ┌─────────────────────────────────────────────┐       ┌───────────────────────────────────────────────────────┐
 │        Zabbix Server 7.0 LTS (Oracle 8)     │       │         App Host: pingcom-debian13 (Debian 13)        │
-│        oracle.myguest.virtualbox.org        │       │            Ex.: 192.168.1.67 / 127.0.0.1              │
 ├─────────────────────────────────────────────┤       ├───────────────────────────────────────────────────────┤
 │ • Zabbix Server + Frontend Web (7.0)        │◄─10050│ • zabbix-agent2                                       │
 │ • HTTP Pollers (StartHTTPPollers)           │──HTTP►│ • Nginx (Reverse Proxy + stub_status em :8080)        │
