@@ -1,16 +1,5 @@
 # Projeto de Monitoramento — Observabilidade Full-Stack do PING.COM com Zabbix 7.0 LTS
 
-**Instituição:** Instituto Federal da Paraíba (IFPB) — Campus João Pessoa  
-**Curso / Disciplina:** Administração de Sistemas Abertos  
-**Professor:** Leonidas Lima  
-**Período Letivo:** 2026.2  
-
-## Integrantes da Equipe
-- **Francisco Farias do Nascimento** — Matrícula: `20251380001`
-- **Kalel Aleksander Nery Bezerra** — Matrícula: `20251380030`
-
----
-
 ## Sumário
 1. [Visão Geral do Projeto](#visão-geral-do-projeto)
 2. [Arquitetura e Topologia de Monitoramento](#arquitetura-e-topologia-de-monitoramento)
