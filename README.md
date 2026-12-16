@@ -117,21 +117,20 @@ As triggers associadas ao host `pingcom-debian13` cobrem indisponibilidade de se
 
 - **HTTP Status diferente de 200 no Dashboard (2 falhas consecutivas):**
   ```text
-```text
-last(/pingcom-debian13/web.test.rspcode[PING.COM - End-to-End (Front-end + API JWT),03 - Consulta Dashboard (SQLite + Express)],#1)<>200 and last(/pingcom-debian13/web.test.rspcode[PING.COM - End-to-End (Front-end + API JWT),03 - Consulta Dashboard (SQLite + Express)],#2)<>200
-```
+  last(/pingcom-debian13/web.test.rspcode[PING.COM - End-to-End (Front-end + API JWT),03 - Consulta Dashboard (SQLite +     Express)],#1)<>200 and last(/pingcom-debian13/web.test.rspcode[PING.COM - End-to-End (Front-end + API JWT),03 - Consulta    Dashboard (SQLite + Express)],#2)<>200
+  ```
 
-  **Falha geral no Web Scenario:**
+- **Falha geral no Web Scenario:**
   ```text
   last(/pingcom-debian13/web.test.fail[PING.COM - End-to-End (Front-end + API JWT)])<>0
   ```
 
-  **Tempo de resposta alto na API (> 1.5s em média nos últimos 5 minutos):**
+- **Tempo de resposta alto na API (> 1.5s em média nos últimos 5 minutos):**
   ```text
   avg(/pingcom-debian13/web.test.time[PING.COM - End-to-End (Front-end + API JWT),03 - Consulta Dashboard (SQLite + Express),resp],5m)>1.5
   ```
 
-  **Expiração do Certificado SSL (< 7 dias, quando em HTTPS):**
+- **Expiração do Certificado SSL (< 7 dias, quando em HTTPS):**
   ```text
   last(/pingcom-debian13/cert.expire_in)<604800
   ```
