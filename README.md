@@ -129,11 +129,6 @@ As triggers associadas ao host `pingcom-debian13` cobrem indisponibilidade de se
   avg(/pingcom-debian13/web.test.time[PING.COM - End-to-End (Front-end + API JWT),03 - Consulta Dashboard (SQLite + Express),resp],5m)>1.5
   ```
 
-- **Expiração do Certificado SSL (< 7 dias, quando em HTTPS):**
-  ```text
-  last(/pingcom-debian13/cert.expire_in)<604800
-  ```
-
 ## Guia de Validação e Testes
 
 Utilize os comandos e telas abaixo para verificar a saúde do ambiente de ponta a ponta:
