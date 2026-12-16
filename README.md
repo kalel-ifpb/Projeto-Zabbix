@@ -18,7 +18,7 @@ Este projeto implementa a observabilidade ponta a ponta da aplicação **PING.CO
 
 - **Monitoramento de Infraestrutura e Aplicação (`pingcom-debian13`):** Coleta métricas do sistema Linux, estado do serviço gerenciado pelo `systemd` (`pingcom.service`), tamanho do banco de dados local SQLite (`pingcom.db`), consumo de memória RSS do processo Node.js e métricas de status do Nginx (`stub_status`).
 - **Monitoramento Externo / *Blackbox* e Autenticação JWT (`Web Scenario`):** Simula o acesso ao front-end estático, executa login via `POST /api/auth/login` com payload JSON (`Raw data`), extrai o token JWT via expressão regular na variável `{token}` e valida uma consulta autenticada em `GET /api/dashboard` com cabeçalho `Authorization: Bearer {token}`.
-- **Detecção de Falhas e Preparação para Visualização:** Define *triggers* para indisponibilidade do serviço, falhas de HTTP/JWT, latência elevada e expiração de certificado TLS, além de estruturar o painel de acompanhamento em tempo real.
+- **Detecção de Falhas e Preparação para Visualização:** Define *triggers* para indisponibilidade do serviço, falhas de HTTP/JWT e latência elevada, além de estruturar o painel de acompanhamento em tempo real.
 
 ---
 
